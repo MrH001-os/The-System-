@@ -1,0 +1,12 @@
+name: threshold_daemon
+description: Rings alarms on Linux without the app window. Runs as a systemd user service.
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.14.0
+dependencies:
+  dbus: ^0.8.1
+  threshold_core: any
+dev_dependencies:
+  lints: any
+  test: any

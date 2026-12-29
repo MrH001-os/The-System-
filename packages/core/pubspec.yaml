@@ -1,0 +1,9 @@
+name: threshold_core
+description: Rules of the app in plain Dart, shared by the UI and the Linux alarm daemon.
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.14.0
+dev_dependencies:
+  lints: any
+  test: any
